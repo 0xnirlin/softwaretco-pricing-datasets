@@ -1,0 +1,40 @@
+vendor_id,name,pillar,starting_monthly_usd,tier_count,requires_annual_contract,minimum_term_months,cancellation_notice_days,hidden_fee_count,monetized_affiliate,last_audited_at,pricing_page_url,softwaretco_audit_url
+lucrovox,LucroVox AI,air,199,3,false,1,0,1,true,2026-11-28T00:00:00Z,https://lucrovox.com/pricing,https://softwaretco.com/pricing/lucrovox/
+my-ai-front-desk,My AI Front Desk,air,99,2,false,1,0,1,true,2026-11-28T00:00:00Z,https://www.myaifrontdesk.com/pricing,https://softwaretco.com/pricing/my-ai-front-desk/
+nextiva,Nextiva (XBert AI),air,23,3,false,1,30,2,true,2026-11-28T00:00:00Z,https://www.nextiva.com/nextiva-pricing.html,https://softwaretco.com/pricing/nextiva/
+openphone,OpenPhone (Quo),air,19,3,false,1,0,1,true,2026-11-28T00:00:00Z,https://www.openphone.com/pricing,https://softwaretco.com/pricing/openphone/
+ruby,Ruby Receptionists,air,250,4,false,1,30,1,true,2026-11-28T00:00:00Z,https://www.ruby.com/pricing/,https://softwaretco.com/pricing/ruby/
+vantaweb,VantaWeb (Anna AI),air,149,3,false,1,0,1,true,2026-11-28T00:00:00Z,https://vantaweb.io/pricing,https://softwaretco.com/pricing/vantaweb/
+buildertrend,Buildertrend,fs,499,3,true,12,30,1,false,2026-11-28T00:00:00Z,https://buildertrend.com/pricing/,https://softwaretco.com/pricing/buildertrend/
+contractor-foreman,Contractor Foreman,fs,49,5,false,1,0,1,true,2026-11-28T00:00:00Z,https://contractorforeman.com/pricing/,https://softwaretco.com/pricing/contractor-foreman/
+housecall-pro,Housecall Pro,fs,79,3,false,1,0,2,true,2026-11-28T00:00:00Z,https://www.housecallpro.com/pricing/,https://softwaretco.com/pricing/housecall-pro/
+houzz-pro,Houzz Pro,fs,99,3,true,12,30,2,true,2026-11-28T00:00:00Z,https://www.houzz.com/pro/pricing,https://softwaretco.com/pricing/houzz-pro/
+jobber,Jobber,fs,49,4,false,1,0,3,true,2026-11-28T00:00:00Z,https://www.getjobber.com/pricing/,https://softwaretco.com/pricing/jobber/
+jobnimbus,JobNimbus,fs,300,3,true,12,30,2,true,2026-11-28T00:00:00Z,https://www.jobnimbus.com/pricing/,https://softwaretco.com/pricing/jobnimbus/
+jobtread,JobTread,fs,199,1,false,1,0,1,true,2026-11-28T00:00:00Z,https://www.jobtread.com/pricing,https://softwaretco.com/pricing/jobtread/
+nickel,Nickel,fs,0,3,false,1,0,1,true,2026-11-28T00:00:00Z,https://www.getnickel.com/pricing,https://softwaretco.com/pricing/nickel/
+servicetitan,ServiceTitan,fs,275,2,true,12,60,2,false,2026-11-28T00:00:00Z,https://www.servicetitan.com/pricing,https://softwaretco.com/pricing/servicetitan/
+simpro,Simpro,fs,200,1,true,12,60,2,false,2026-11-28T00:00:00Z,https://www.simprogroup.com/pricing,https://softwaretco.com/pricing/simpro/
+boulevard,Boulevard,med,159,3,false,1,30,3,true,2026-11-28T00:00:00Z,https://www.joinblvd.com/pricing,https://softwaretco.com/pricing/boulevard/
+clinicsense,ClinicSense,med,39,3,false,1,0,1,true,2026-11-28T00:00:00Z,https://clinicsense.com/pricing,https://softwaretco.com/pricing/clinicsense/
+gohighlevel,GoHighLevel,med,97,3,false,1,0,2,true,2026-11-28T00:00:00Z,https://www.gohighlevel.com/pricing,https://softwaretco.com/pricing/gohighlevel/
+gymdesk,Gymdesk,med,75,4,false,1,0,2,true,2026-11-28T00:00:00Z,https://gymdesk.com/pricing,https://softwaretco.com/pricing/gymdesk/
+mindbody,Mindbody,med,139,3,true,12,30,3,false,2026-11-28T00:00:00Z,https://www.mindbodyonline.com/business/pricing,https://softwaretco.com/pricing/mindbody/
+momence,Momence,med,129,2,false,1,30,2,true,2026-11-28T00:00:00Z,https://momence.com/pricing,https://softwaretco.com/pricing/momence/
+vagaro,Vagaro,med,30,2,false,1,0,2,false,2026-11-28T00:00:00Z,https://www.vagaro.com/pro/pricing,https://softwaretco.com/pricing/vagaro/
+weave,Weave,med,249,3,true,12,30,2,true,2026-11-28T00:00:00Z,https://www.getweave.com/pricing/,https://softwaretco.com/pricing/weave/
+wellnessliving,WellnessLiving,med,69,3,true,12,30,3,true,2026-11-28T00:00:00Z,https://www.wellnessliving.com/pricing/,https://softwaretco.com/pricing/wellnessliving/
+zenoti,Zenoti,med,400,2,true,24,60,2,false,2026-11-28T00:00:00Z,https://www.zenoti.com/pricing,https://softwaretco.com/pricing/zenoti/
+appfolio,AppFolio,pm,0,3,true,12,30,3,false,2026-11-28T00:00:00Z,https://www.appfolio.com/pricing,https://softwaretco.com/pricing/appfolio/
+baselane,Baselane,pm,0,2,false,1,0,1,true,2026-11-28T00:00:00Z,https://www.baselane.com/pricing/,https://softwaretco.com/pricing/baselane/
+buildium,Buildium,pm,65,3,false,1,0,2,true,2026-11-28T00:00:00Z,https://www.buildium.com/pricing/,https://softwaretco.com/pricing/buildium/
+doorloop,DoorLoop,pm,69,3,false,1,30,1,true,2026-11-28T00:00:00Z,https://www.doorloop.com/pricing,https://softwaretco.com/pricing/doorloop/
+innago,Innago,pm,0,1,false,1,0,2,true,2026-11-28T00:00:00Z,https://innago.com/pricing/,https://softwaretco.com/pricing/innago/
+stessa,Stessa,pm,0,3,false,1,0,1,true,2026-11-28T00:00:00Z,https://www.stessa.com/pricing/,https://softwaretco.com/pricing/stessa/
+turbotenant,TurboTenant,pm,0,3,false,1,0,1,true,2026-11-28T00:00:00Z,https://www.turbotenant.com/pricing/,https://softwaretco.com/pricing/turbotenant/
+7shifts,7shifts,pos,0,4,false,1,0,1,true,2026-11-28T00:00:00Z,https://www.7shifts.com/pricing/,https://softwaretco.com/pricing/7shifts/
+clover,Clover POS,pos,85,2,true,36,30,2,false,2026-11-28T00:00:00Z,https://www.clover.com/pos-systems/restaurants,https://softwaretco.com/pricing/clover/
+lightspeed,Lightspeed Restaurant,pos,69,3,true,12,30,2,true,2026-11-28T00:00:00Z,https://www.lightspeedhq.com/pos/restaurant/pricing/,https://softwaretco.com/pricing/lightspeed/
+square,Square for Restaurants,pos,0,3,false,1,0,2,true,2026-11-28T00:00:00Z,https://squareup.com/us/en/point-of-sale/restaurants/pricing,https://softwaretco.com/pricing/square/
+toast,Toast POS,pos,0,2,true,24,30,3,false,2026-11-28T00:00:00Z,https://pos.toasttab.com/pricing,https://softwaretco.com/pricing/toast/
+touchbistro,TouchBistro,pos,69,1,true,12,30,2,true,2026-11-28T00:00:00Z,https://www.touchbistro.com/pricing/,https://softwaretco.com/pricing/touchbistro/
